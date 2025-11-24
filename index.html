@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>حوده استور</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #0a1a2f;
+            color: #ffffff;
+            margin: 0;
+            padding: 0;
+        }
+        header {
+            background-color: #021f4f;
+            padding: 20px;
+            text-align: center;
+        }
+        header h1 {
+            margin: 0;
+            color: #00bfff;
+        }
+        section {
+            padding: 20px;
+        }
+        h2 {
+            color: #00bfff;
+            border-bottom: 2px solid #00bfff;
+            padding-bottom: 5px;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-bottom: 20px;
+        }
+        th, td {
+            border: 1px solid #00bfff;
+            padding: 10px;
+            text-align: center;
+        }
+        th {
+            background-color: #021f4f;
+        }
+        button {
+            background-color: #00bfff;
+            color: #021f4f;
+            border: none;
+            padding: 10px 20px;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+        button:hover {
+            background-color: #0091ea;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>حوده استور 🎮🥇</h1>
+    <p>شحن فري فاير، ببجي، بيس، فيفا، روبلكس، تيكتوك</p>
+</header>
+
+<section>
+    <h2>فري فاير أكونت 💎</h2>
+    <table>
+        <tr><th>عدد الـ💎</th><th>السعر</th><th>شراء</th></tr>
+        <tr><td>100</td><td>55 جنيه</td><td><button onclick="buy('100💎','55جنيه')">شراء</button></td></tr>
+        <tr><td>220</td><td>110 جنيه</td><td><button onclick="buy('220💎','110جنيه')">شراء</button></td></tr>
+        <tr><td>310</td><td>145 جنيه</td><td><button onclick="buy('310💎','145جنيه')">شراء</button></td></tr>
+        <tr><td>520</td><td>245 جنيه</td><td><button onclick="buy('520💎','245جنيه')">شراء</button></td></tr>
+        <tr><td>1060</td><td>440 جنيه</td><td><button onclick="buy('1060💎','440جنيه')">شراء</button></td></tr>
+        <tr><td>2080</td><td>860 جنيه</td><td><button onclick="buy('2080💎','860جنيه')">شراء</button></td></tr>
+        <tr><td>5600</td><td>2200 جنيه</td><td><button onclick="buy('5600💎','2200جنيه')">شراء</button></td></tr>
+    </table>
+
+    <h2>فري فاير إيدي 🆔</h2>
+    <table>
+        <tr><th>عدد الـ💎</th><th>السعر</th><th>شراء</th></tr>
+        <tr><td>110</td><td>60 جنيه</td><td><button onclick="buy('110💎','60جنيه')">شراء</button></td></tr>
+        <tr><td>220</td><td>120 جنيه</td><td><button onclick="buy('220💎','120جنيه')">شراء</button></td></tr>
+        <tr><td>340</td><td>155 جنيه</td><td><button onclick="buy('340💎','155جنيه')">شراء</button></td></tr>
+        <tr><td>572</td><td>250 جنيه</td><td><button onclick="buy('572💎','250جنيه')">شراء</button></td></tr>
+        <tr><td>1023</td><td>460 جنيه</td><td><button onclick="buy('1023💎','460جنيه')">شراء</button></td></tr>
+        <tr><td>1166</td><td>475 جنيه</td><td><button onclick="buy('1166💎','475جنيه')">شراء</button></td></tr>
+        <tr><td>2079</td><td>870 جنيه</td><td><button onclick="buy('2079💎','870جنيه')">شراء</button></td></tr>
+        <tr><td>2398</td><td>980 جنيه</td><td><button onclick="buy('2398💎','980جنيه')">شراء</button></td></tr>
+        <tr><td>5016</td><td>2100 جنيه</td><td><button onclick="buy('5016💎','2100جنيه')">شراء</button></td></tr>
+    </table>
+
+    <h2>ببجي موبايل 🎮</h2>
+    <table>
+        <tr><th>الكمية</th><th>السعر</th><th>شراء</th></tr>
+        <tr><td>60 شده</td><td>55 جنيه</td><td><button onclick="buy('60 شده','55جنيه')">شراء</button></td></tr>
+        <tr><td>325 شده</td><td>225 جنيه</td><td><button onclick="buy('325 شده','225جنيه')">شراء</button></td></tr>
+        <tr><td>660 شده</td><td>440 جنيه</td><td><button onclick="buy('660 شده','440جنيه')">شراء</button></td></tr>
+        <tr><td>985 شده</td><td>660 جنيه</td><td><button onclick="buy('985 شده','660جنيه')">شراء</button></td></tr>
+        <tr><td>1800 شده</td><td>1100 جنيه</td><td><button onclick="buy('1800 شده','1100جنيه')">شراء</button></td></tr>
+        <tr><td>3850 شده</td><td>2150 جنيه</td><td><button onclick="buy('3850 شده','2150جنيه')">شراء</button></td></tr>
+        <tr><td>8100 شده</td><td>3950 جنيه</td><td><button onclick="buy('8100 شده','3950جنيه')">شراء</button></td></tr>
+    </table>
+
+    <h2>بيس موبايل 🎮</h2>
+    <table>
+        <tr><th>عدد الكوينز</th><th>السعر</th><th>شراء</th></tr>
+        <tr><td>130</td><td>75 جنيه</td><td><button onclick="buy('130 كوينز','75جنيه')">شراء</button></td></tr>
+        <tr><td>550</td><td>275 جنيه</td><td><button onclick="buy('550 كوينز','275جنيه')">شراء</button></td></tr>
+        <tr><td>1040</td><td>475 جنيه</td><td><button onclick="buy('1040 كوينز','475جنيه')">شراء</button></td></tr>
+        <tr><td>2130</td><td>920 جنيه</td><td><button onclick="buy('2130 كوينز','920جنيه')">شراء</button></td></tr>
+        <tr><td>3250</td><td>1400 جنيه</td><td><button onclick="buy('3250 كوينز','1400جنيه')">شراء</button></td></tr>
+        <tr><td>5700</td><td>2250 جنيه</td><td><button onclick="buy('5700 كوينز','2250جنيه')">شراء</button></td></tr>
+    </table>
+
+    <h2>فيفا موبايل 🎮</h2>
+    <table>
+        <tr><th>الكمية</th><th>السعر</th><th>شراء</th></tr>
+        <tr><td>100⏺</td><td>75 جنيه</td><td><button onclick="buy('100⏺','75جنيه')">شراء</button></td></tr>
+        <tr><td>600⏺</td><td>250 جنيه</td><td><button onclick="buy('600⏺','250جنيه')">شراء</button></td></tr>
+        <tr><td>1200⏺</td><td>550 جنيه</td><td><button onclick="buy('1200⏺','550جنيه')">شراء</button></td></tr>
+        <tr><td>2600⏺</td><td>1050 جنيه</td><td><button onclick="buy('2600⏺','1050جنيه')">شراء</button></td></tr>
+        <tr><td>6900⏺</td><td>2440 جنيه</td><td><button onclick="buy('6900⏺','2440جنيه')">شراء</button></td></tr>
+        <tr><td>14000⏺</td><td>4900 جنيه</td><td><button onclick="buy('14000⏺','4900جنيه')">شراء</button></td></tr>
+    </table>
+
+    <h2>روبلكس 🎮</h2>
+    <table>
+        <tr><th>عدد العملات</th><th>السعر</th><th>شراء</th></tr>
+        <tr><td>40</td><td>45 جنيه</td><td><button onclick="buy('40 عمله','45جنيه')">شراء</button></td></tr>
+        <tr><td>80</td><td>70 جنيه</td><td><button onclick="buy('80 عمله','70جنيه')">شراء</button></td></tr>
+        <tr><td>400</td><td>250 جنيه</td><td><button onclick="buy('400 عمله','250جنيه')">شراء</button></td></tr>
+        <tr><td>800</td><td>450 جنيه</td><td><button onclick="buy('800 عمله','450جنيه')">شراء</button></td></tr>
+        <tr><td>1700</td><td>900 جنيه</td><td><button onclick="buy('1700 عمله','900جنيه')">شراء</button></td></tr>
+        <tr><td>4500</td><td>2200 جنيه</td><td><button onclick="buy('4500 عمله','2200جنيه')">شراء</button></td></tr>
+        <tr><td>10000</td><td>4350 جنيه</td><td><button onclick="buy('10000 عمله','4350جنيه')">شراء</button></td></tr>
+    </table>
+
+    <h2>تيكتوك 🎮</h2>
+    <table>
+        <tr><th>عدد الكوين</th><th>السعر</th><th>شراء</th></tr>
+        <tr><td>150</td><td>100 جنيه</td><td><button onclick="buy('150 كوين','100جنيه')">شراء</button></td></tr>
+        <tr><td>250</td><td>180 جنيه</td><td><button onclick="buy('250 كوين','180جنيه')">شراء</button></td></tr>
+        <tr><td>350</td><td>225 جنيه</td><td><button onclick="buy('350 كوين','225جنيه')">شراء</button></td></tr>
+        <tr><td>500</td><td>290 جنيه</td><td><button onclick="buy('500 كوين','290جنيه')">شراء</button></td></tr>
+        <tr><td>700</td><td>430 جنيه</td><td><button onclick="buy('700 كوين','430جنيه')">شراء</button></td></tr>
+        <tr><td>800</td><td>500 جنيه</td><td><button onclick="buy('800 كوين','500جنيه')">شراء</button></td></tr>
+        <tr><td>1000</td><td>570 جنيه</td><td><button onclick="buy('1000 كوين','570جنيه')">شراء</button></td></tr>
+        <tr><td>1700</td><td>1000 جنيه</td><td><button onclick="buy('1700 كوين','1000جنيه')">شراء</button></td></tr>
+        <tr><td>2000</td><td>1140 جنيه</td><td><button onclick="buy('2000 كوين','1140جنيه')">شراء</button></td></tr>
+        <tr><td>3000</td><td>1700 جنيه</td><td><button onclick="buy('3000 كوين','1700جنيه')">شراء</button></td></tr>
+        <tr><td>3500</td><td>1970 جنيه</td><td><button onclick="buy('3500 كوين','1970جنيه')">شراء</button></td></tr>
+        <tr><td>4000</td><td>2260 جنيه</td><td><button onclick="buy('4000 كوين','2260جنيه')">شراء</button></td></tr>
+        <tr><td>5000</td><td>2830 جنيه</td><td><button onclick="buy('5000 كوين','2830جنيه')">شراء</button></td></tr>
+        <tr><td>6000</td><td>3360 جنيه</td><td><button onclick="buy('6000 كوين','3360جنيه')">شراء</button></td></tr>
+        <tr><td>7000</td><td>3940 جنيه</td><td><button onclick="buy('7000 كوين','3940جنيه')">شراء</button></td></tr>
+        <tr><td>10000</td><td>5600 جنيه</td><td><button onclick="buy('10000 كوين','5600جنيه')">شراء</button></td></tr>
+        <tr><td>15000</td><td>8420 جنيه</td><td><button onclick="buy('15000 كوين','8420جنيه')">شراء</button></td></tr>
+        <tr><td>20000</td><td>11230 جنيه</td><td><button onclick="buy('20000 كوين','11230جنيه')">شراء</button></td></tr>
+        <tr><td>30000</td><td>16850 جنيه</td><td><button onclick="buy('30000 كوين','16850جنيه')">شراء</button></td></tr>
+        <tr><td>50000</td><td>28000 جنيه</td><td><button onclick="buy('50000 كوين','28000جنيه')">شراء</button></td></tr>
+    </table>
+
+</section>
+
+<script>
+function buy(item, price) {
+    let phoneNumber = '+201013267516'; // الرقم مع رمز الدولة
+    let text = `مرحبا، أريد شراء ${item} بسعر ${price}`;
+    let url = `https://wa.me/${phoneNumber}?text=${encodeURIComponent(text)}`;
+    window.open(url, '_blank');
+}
+</script>
+
+</body>
+</html>
